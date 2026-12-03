@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> The Cool Crow: Cost </title>
+    <link rel="stylesheet" href="stylish.css">
+</head>
+<body>
+    
+    <a href="index.html"> Home </a> /
+    <a href="menu.html"> Menu </a> /
+    <a href="calculator.html"> Order </a>
+
+    <h1> Welcome to the Cool Crow!</h1>
+
+    <h2> Thank you for visting Cool Crow!</h2>
+    <img src="hat_crow.jpg">
+    
+    <h2>Cost Calculator</h2>
+
+    <label> Item 1 Price </label>
+    <input type="number" id="price1">
+
+    <br> <label> Number of Item 1 : </label>
+    <input type="number" id="quantity1">
+
+    <br> <label> Item 2 Price </label>
+    <input type="number" id="price2">
+
+    <br> <label> Number of Item 2 : </label>
+    <input type="number" id="quantity2">
+
+    <br> <br> 
+    <button onclick="calculate()">Calculate </button>
+    <button onclick="clearAll()">Clear</button>
+
+    <p id="final">Total Cost: $0.00</p>
+    <p id="total2"> </p>
+
+        
+        <script src="stuff.js"></script>
+</body>
+</html>
